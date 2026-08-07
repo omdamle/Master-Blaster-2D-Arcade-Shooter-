@@ -1,0 +1,49 @@
+# MASTER BLASTER
+
+## Game Concept
+Master Blaster is a fast-paced 2D arcade shooter made with Python and Pygame. The player controls a blue ship at the bottom of the screen that moves left and right and shoots incoming enemy blocks. Enemies move side-to-side while slowly drifting downward. They come in three sizes (single, double, triple); larger enemies are worth more points.
+
+## Controls
+- Move left: A
+- Move right: D
+- Shoot: Spacebar
+- Restart (from game over or during play): R
+- Quit: Q or window close
+
+## How to Run
+1. Install Python 3.x.
+2. Install Pygame:
+   pip install pygame
+3. Place the script and optional assets in the same folder:
+   - Master_Blaster.py
+   - black_background.png (optional)
+   - Bullet_Shooting_Sound.wav (optional)
+4. Run:
+   python Master_Blaster.py
+
+If the optional assets are missing, the game runs with a simple black background and no shooting sound.
+
+## Assets
+- black_background.png — Optional background image.
+- Bullet_Shooting_Sound.wav — Optional shooting sound effect.
+
+## Scoring & Gameplay
+- Enemy sizes award different points:
+  - Single block = 10 points
+  - Double block = 20 points
+  - Triple block = 30 points
+- The game runs on a 120-second timer (Time Left shown on-screen).
+- Enemies spawn faster over time and as score increases.
+- Goal: survive and get the highest score within 120 seconds.
+
+## Classes 
+- Player: Handles the player's ship, movement, and shooting.
+- Bullet: Represents bullets fired by the player and handles movement.
+- Enemy: Represents enemies, their horizontal oscillation, and downward drift.
+
+## Notes
+- The game displays a name prompt at start then enter your name (max 15 characters) and press Enter.
+- Restart or quit options appear on the game-over screen.
+- The game is intentionally lightweight and easy to extend.
+
+Enjoy the game!
